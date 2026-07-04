@@ -1,0 +1,7 @@
+.venv/
+venv/
+agents/
+__pycache__/
+*.pyc
+.env
+blog_post.md
